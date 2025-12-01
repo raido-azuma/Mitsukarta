@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ミツカルタ (Mitsukarta)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>ミツカルタ</h1>
+        <p>場にある文字を３つ以上使って単語を作ろう！
+            <br>※点や丸は自由に付けられるよ（は→ばorぱ）
+            <br>※文字を小さくしても良いよ（つ→っ）
+        </p>
+    </header>
+
+    <div id="game-area">
+        <div id="score">獲得枚数: 0</div>
+
+        <div id="cardContainer">
+            <!-- Cards will be generated here -->
+        </div>
+
+        <div id="message"></div>
+
+        <div id="controls">
+            <div class="input-group">
+                <input type="text" id="wordInput" placeholder="言葉を入力 (ひらがな)" autocomplete="off">
+                <button id="submitBtn">決定</button>
+            </div>
+            <button id="passBtn">パス (カード入れ替え)</button>
+        </div>
+    </div>
+
+    <div id="gameOverModal" class="modal">
+        <div class="modal-content">
+            <h2>ゲーム終了</h2>
+            <p>あなたの記録</p>
+            <div id="finalScore">0</div>
+            <p>枚</p>
+            <button id="restartBtn">もう一度遊ぶ</button>
+        </div>
+    </div>
+
+    <script src="kana_utils.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
